@@ -1,4 +1,4 @@
-# Olá, eu sou o Arthur Saraiva 👋
+# Arthur Saraiva
 
 Estudante de Computação na **Universidade Federal de Viçosa (UFV)**.
 ---
