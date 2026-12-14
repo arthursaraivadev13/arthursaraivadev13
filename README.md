@@ -1,7 +1,6 @@
 # Olá, eu sou o Arthur Saraiva 👋
 
-Estudante de Computação na **Universidade Federal de Viçosa (UFV)**, com foco em **C++**, desenvolvimento de interfaces gráficas, algoritmos para maratonas de programação e arquitetura de software.
-
+Estudante de Computação na **Universidade Federal de Viçosa (UFV)**.
 ---
 
 ### 🚀 Projeto em Destaque
